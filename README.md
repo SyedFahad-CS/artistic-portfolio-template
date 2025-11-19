@@ -1,20 +1,46 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Artistic Portfolio Template
 
-# Run and deploy your AI Studio app
+A minimal, elegant, and responsive portfolio template built for designers, illustrators, photographers, and visual artists who want to showcase work with clarity and style. Focused on visual hierarchy, fast load times, and accessibility.
 
-This contains everything you need to run your app locally.
+## Features
+- Clean, gallery-first homepage with featured work
+- Project detail pages with image galleries and captions
+- Lightbox viewer and smooth micro-interactions
 
-View your app in AI Studio: https://ai.studio/apps/drive/1Gl9Vey10Mj-vYSfMvXHQbD6HFZ_OlfXQ
+## Demo & Screenshots
+- Live Demo: []
 
-## Run Locally
+## Quick Start
+1. Clone the repo:
+   git clone <repo-url> .
+2. Install dependencies (if applicable):
+   npm install
+3. Start development server:
+   npm run dev
+4. Build for production:
+   npm run build
+5. Preview production build:
+   npm run serve
 
-**Prerequisites:**  Node.js
 
+## Performance & Accessibility Tips
+- Use responsive image sets (`srcset`) and modern formats (WebP/AVIF).
+- Provide descriptive `alt` text for all images.
+- Ensure sufficient color contrast and visible focus outlines.
+- Prefer semantic HTML and ARIA where necessary.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Deployment
+Deploy to any static host: GitHub Pages, Netlify, Vercel.
+- Netlify example: connect repo → build command `npm run build` → publish `dist/` (or `public/`)
+
+## Contributing
+Contributions and suggestions welcome. Open an issue or submit a concise pull request. Keep changes focused and document breaking changes.
+
+## License
+Add a LICENSE file (recommended: MIT) and update this section accordingly.
+
+## Credits & Designer Notes
+- Showcase 10–20 curated pieces; prioritize clarity over quantity.
+- Maintain consistent aspect ratios for cleaner grids or use intentional variety for dynamic layouts.
+- Lead with a clear statement of what you do and how to contact you.
+

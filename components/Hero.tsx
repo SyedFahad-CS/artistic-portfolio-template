@@ -33,9 +33,10 @@ export const Hero: React.FC = () => {
       {/* Artistic Background Image with Parallax */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?q=80&w=2670&auto=format&fit=crop"
+          // src="https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?q=80&w=2670&auto=format&fit=crop"
+          src="https://res.cloudinary.com/dhwrnmpds/image/upload/v1763575833/home-1_nnm7tj.jpg"
           alt="Abstract Art Background"
-          className="w-full h-[120%] object-cover opacity-40 blur-[1px] transition-transform duration-75 ease-out"
+          className="w-full h-[120%] object-cover opacity-100 blur-[1px] transition-transform duration-75 ease-out fit-crop"
           style={{ transform: `translateY(${scrollY * 0.2}px)` }}
         />
         {/* Gradient Overlay to blend into the cream background at the bottom */}
@@ -55,11 +56,11 @@ export const Hero: React.FC = () => {
             <span className="text-xs font-sans uppercase tracking-widest text-charcoal/80">Available for Commissions</span>
           </div>
 
-          <h1 className="font-serif text-4xl md:text-5xl lg:text-9xl leading-snug md:leading-[1.1] mb-10 tracking-tight">
+          <h1 className="font-serif text-4xl md:text-4xl lg:text-8xl leading-snug md:leading-[1.1] mb-10 tracking-tight">
             Art is the <br className="hidden md:block" />
             <span className="relative inline-block mx-2 md:mx-4 z-10">
               silence
-              <HandUnderline color="#D4FCE0" />
+              <HandUnderline color="#657fa3ff" />
             </span>
             <br className="hidden md:block" />
             between the notes.
@@ -84,7 +85,7 @@ export const Hero: React.FC = () => {
             <a 
               href="#about" 
               onClick={(e) => scrollToSection(e, 'about')}
-              className="px-8 py-4 bg-white/40 border border-charcoal/20 rounded-2xl font-medium hover:bg-white hover:border-charcoal transition-all duration-300 text-center backdrop-blur-sm min-w-[200px]"
+              className="px-8 py-4 bg-white/40 border border-charcoal/20 rounded-2xl font-medium hover:bg-transparent hover:border-charcoal transition-all duration-300 text-center backdrop-blur-sm min-w-[200px]"
             >
               Artist Profile
             </a>

@@ -18,27 +18,27 @@ export interface ArtPiece {
 export const works: ArtPiece[] = [
   {
     id: 1,
-    title: "Ethereal Geometry",
-    category: "Digital Canvas",
+    title: "Into the Storm",
+    category: "Photography — Action / Adventure",
     year: "2024",
-    image: "https://picsum.photos/seed/art1/800/1000",
+    image: "https://res.cloudinary.com/dhwrnmpds/image/upload/v1763575833/home-2_rxmuht.jpg",
     color: "bg-lavender",
     dimensions: "4000 x 5000 px",
-    medium: "Generative / WebGL",
+    medium: "Canon EOS R5 Digital Capture",
     technique: "Algorithmic noise layering",
-    description: "A digital exploration of mathematical perfection meeting human imperfection. 'Ethereal Geometry' questions the rigidity of grid systems by introducing organic chaos into structured algorithms. The piece evolves over time, shifting its hue based on the time of day of the viewer."
+    description: "A digital exploration of chaos and order, 'Into the Storm' captures the raw energy of a tempest through generative art techniques. Using algorithmic noise layering and dynamic color mapping, this piece evokes the tumultuous beauty of nature's most violent phenomena, inviting viewers to find serenity within the storm."
   },
   {
     id: 2,
     title: "Silence in Motion",
     category: "Photography",
     year: "2023",
-    image: "https://picsum.photos/seed/art2/800/1000",
+    image: "https://res.cloudinary.com/dhwrnmpds/image/upload/v1763575832/home-3_nmpleq.jpg",
     color: "bg-mint",
     dimensions: "24 x 36 in",
     medium: "Archival Pigment Print",
     technique: "Long exposure",
-    description: "Capturing the stillness within the chaos of the modern commute. This series was shot during rush hour in Tokyo, yet it isolates individual moments of calm using extreme long-exposure techniques that blur the masses into a river of ghosts, leaving only the stationary subject in sharp focus."
+    description: "Capturing the stillness within the chaos of the traditional commute. This series was shot during rush hour in Srinagar, yet it isolates individual moments of calm using extreme long-exposure techniques that blur the masses into a river of ghosts, leaving only the stationary subject in sharp focus."
   },
   {
     id: 3,

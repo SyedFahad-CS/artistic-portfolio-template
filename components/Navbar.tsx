@@ -50,7 +50,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onViewChange }) => {
           onClick={() => onViewChange('home')} 
           className="text-3xl font-serif font-bold tracking-tighter z-50 relative hover:opacity-80 transition-opacity"
         >
-          Lumière.
+          Omar Bazaz.
         </button>
 
         {/* Desktop Navigation */}
